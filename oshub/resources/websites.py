@@ -1,6 +1,6 @@
 websites = {
     "1" : {
-        "https://usersearch.org",
+        "https://usersearch.com/",
         "https://namecheckr.com",
         "https://whatsmyname.app"
     },
